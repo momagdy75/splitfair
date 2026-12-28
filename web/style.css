@@ -1,0 +1,32 @@
+@import '@fontsource-variable/figtree';
+:root { --teal: #0f6b74; --dark: #0b3338; --sun: #ffc845; --line: #c9dcde; --coral: #b8391f; }
+* { box-sizing: border-box; }
+body { margin: 0; font: 16px/1.5 'Figtree Variable', system-ui, sans-serif; color: var(--dark); background: #fff; }
+main { width: min(940px, 100% - 40px); margin: 0 auto; padding: 44px 0 72px; }
+.new { max-width: 460px; padding-top: 10vh; }
+h1 { margin: 0 0 26px; font-size: clamp(34px, 6vw, 52px); font-weight: 800; line-height: 1.05; letter-spacing: -0.03em; text-wrap: balance; }
+h2 { margin: 0 0 12px; font-size: 20px; }
+form { display: grid; gap: 14px; }
+label { display: grid; gap: 4px; font-size: 15px; }
+input, select, textarea, button { font: inherit; color: inherit; }
+input, select, textarea { width: 100%; padding: 10px 12px; border: 1px solid #8fb0b4; border-radius: 8px; background: #fff; }
+button { cursor: pointer; border: 0; border-radius: 8px; padding: 12px; background: var(--teal); color: #fff; font-weight: 700; }
+button:disabled { opacity: 0.4; cursor: default; }
+:focus-visible { outline: 3px solid var(--sun); outline-offset: 2px; }
+.settle { background: var(--sun); border-radius: 14px; padding: 22px 24px; margin-bottom: 38px; }
+.settle p { display: flex; justify-content: space-between; gap: 16px; margin: 0; padding: 6px 0; font-size: 19px; }
+.columns { display: grid; grid-template-columns: 1fr 1.25fr; gap: 48px; }
+fieldset { margin: 0; padding: 0; border: 0; }
+.share { display: grid; grid-template-columns: 1fr 38px 32px 38px; align-items: center; padding: 4px 0; }
+.share button { padding: 5px 0; background: #e0eeef; color: var(--dark); }
+output { text-align: center; font-variant-numeric: tabular-nums; }
+ul { list-style: none; margin: 0; padding: 0; }
+.balances { margin-bottom: 32px; }
+li { display: flex; justify-content: space-between; gap: 16px; padding: 11px 0; border-bottom: 1px solid var(--line); }
+li b { font-variant-numeric: tabular-nums; color: var(--teal); }
+li b.owes { color: var(--coral); }
+small { display: block; font-size: 14px; color: #4b6b6f; }
+.right { text-align: right; }
+.remove { display: block; margin-left: auto; padding: 0; background: none; color: #4b6b6f; font-weight: 400; font-size: 14px; text-decoration: underline; }
+[role='alert'] { margin: 0; min-height: 1.5em; color: var(--coral); font-weight: 600; }
+@media (max-width: 720px) { .columns { grid-template-columns: 1fr; } }
